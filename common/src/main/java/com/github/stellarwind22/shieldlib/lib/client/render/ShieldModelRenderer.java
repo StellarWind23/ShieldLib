@@ -67,7 +67,7 @@ public interface ShieldModelRenderer extends SpecialModelRenderer<DataComponentM
 
             //Handle override
             if (overlayTexture != null) {
-                collector.submitModelPart(model().plate(), poseStack, RenderTypes.entitySolid(overlayTexture), light, overlay, sprites().get(overlayTexture), false,false, -1, null, outlineColor);
+                collector.submitModelPart(model().plate(), poseStack, RenderTypes.entitySolid(overlayTexture), light, overlay, sprites().get(new SpriteId(ShieldLibClient.SHIELD_ATLAS_LOCATION, overlayTexture)), false,false, -1, null, outlineColor);
 
             } else if (hasPatterns) {   //Handle normal patterns
 
